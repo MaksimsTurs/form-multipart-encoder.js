@@ -1,0 +1,20 @@
+{
+  "name": "@maksims/form-multipart-encoder.js",
+  "version": "1.0.0",
+  "description": "Simple multipart form data encoding and decoding library.",
+  "license": "ISC",
+  "author": "MaksimsTurs",
+  "type": "module",
+  "main": "./src/form-multipart-encoder.js",
+  "types": "./types/form-multipart-encoder.d.ts",
+  "bugs": {
+    "url": "https://github.com/MaksimsTurs/form-multipart-encoder.js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaksimsTurs/form-multipart-encoder.js.git"
+  },
+  "devDependencies": {
+    "@maksims/is.js": "^1.0.1"
+  }
+}
